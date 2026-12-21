@@ -1,0 +1,15 @@
+{
+	"node": "n8n-nodes-upnext.upNext",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Marketing & Content", "Communication"],
+	"resources": {
+		"credentialDocumentation": [
+			{ "url": "https://upnext.io/api/#authentication" }
+		],
+		"primaryDocumentation": [
+			{ "url": "https://upnext.io/api/" }
+		]
+	},
+	"alias": ["Facebook", "Facebook Pages", "Reels", "Social Media", "Scheduler"]
+}

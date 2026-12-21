@@ -1,4 +1,4 @@
-# @upnext.io/n8n-nodes-upnext
+# n8n-nodes-upnext
 
 This is an n8n community node for [UpNext](https://upnext.io). It lets you publish posts and Reels to many Facebook Pages from your n8n workflows: add posts to the queue of a Page Group, post next or now, schedule them, put the link in the first comment, and change how many posts a group publishes per day.
 
@@ -10,7 +10,7 @@ UpNext connects your Facebook Pages once with Meta's official login. Your workfl
 
 ## Installation
 
-Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n community nodes documentation and install `@upnext.io/n8n-nodes-upnext`.
+Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n community nodes documentation and install `n8n-nodes-upnext`.
 
 ## Operations
 
@@ -61,6 +61,9 @@ For an image post, add the image URL: UpNext puts the link in the first comment 
 - [Automate Facebook Pages with n8n (guide and free template)](https://upnext.io/facebook-n8n-automation/)
 
 ## Version history
+
+### 0.1.1
+Package renamed to `n8n-nodes-upnext` (the scoped name could not be executed by n8n).
 
 ### 0.1.0
 
