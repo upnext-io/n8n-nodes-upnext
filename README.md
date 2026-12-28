@@ -1,5 +1,7 @@
 # n8n-nodes-upnext
 
+**Verified by n8n.** Install it from the nodes panel on n8n Cloud and self-hosted n8n.
+
 This is an n8n community node for [UpNext](https://upnext.io). It lets you publish posts and Reels to many Facebook Pages from your n8n workflows: add posts to the queue of a Page Group, post next or now, schedule them, put the link in the first comment, and change how many posts a group publishes per day.
 
 UpNext connects your Facebook Pages once with Meta's official login. Your workflow only needs an UpNext API key: no Meta developer app, no App Review and no Page access tokens to refresh.
@@ -10,7 +12,12 @@ UpNext connects your Facebook Pages once with Meta's official login. Your workfl
 
 ## Installation
 
-Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n community nodes documentation and install `n8n-nodes-upnext`.
+This node is verified by n8n, so you can install it from the editor on **n8n Cloud** and **self-hosted n8n**:
+
+1. Open the nodes panel (**+**) and search for **UpNext**.
+2. Click **Install**. The instance owner or an admin installs it once for everyone.
+
+On older self-hosted versions, open **Settings → Community nodes → Install** and enter `n8n-nodes-upnext`. See the [community nodes installation guide](https://docs.n8n.io/integrations/community-nodes/installation/).
 
 ## Operations
 
@@ -42,11 +49,11 @@ Post options: first comment, link placement (post text or first comment), custom
 2. In UpNext, open **Tools → API** and create a key. It is shown only once.
 3. In n8n, create an **UpNext API** credential and paste the key (it starts with `upn_`).
 
-The API is available on every UpNext plan and during the free trial. Limits: 60 requests per minute per key and 500 posts per 24 hours per workspace.
+The API is available on every UpNext plan, including the Free plan (1,000 requests per month), and during the free trial. Limits: 60 requests per minute per key and 500 posts per 24 hours per workspace.
 
 ## Compatibility
 
-Tested with n8n 2.x. Requires n8n with community nodes enabled.
+Tested with n8n 2.x. Works on n8n Cloud and self-hosted n8n.
 
 ## Usage
 
